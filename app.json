@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "WaterTracker",
+    "slug": "watertracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/app-logo.png.png",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1D2A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.example.watertracker"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.watertracker.ios",
+      "supportsTablet": false
+    }
+  }
+}
